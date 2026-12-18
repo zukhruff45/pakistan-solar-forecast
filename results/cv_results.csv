@@ -1,0 +1,11 @@
+config,mean,std
+GradientBoosting | history + weather | clearness index,0.6748756232568486,0.10176509702908698
+GradientBoosting | history + weather | direct GHI,0.685376296469606,0.10825575742048348
+Ridge | history + weather | clearness index,0.6883097886097986,0.10397236674459638
+Ridge | history + weather | direct GHI,0.6904139949430356,0.10294080076586955
+Ridge | history only | clearness index,0.7078910487952617,0.10456293440620455
+Ridge | history only | direct GHI,0.7103673605924473,0.1034776755919107
+GradientBoosting | history only | direct GHI,0.7195625577999686,0.1022038985705669
+GradientBoosting | history only | clearness index,0.7197482528843234,0.10685349847086816
+Climatology,0.8186682005927879,0.11617624386217995
+Persistence,0.8244641847141739,0.1296581694210491

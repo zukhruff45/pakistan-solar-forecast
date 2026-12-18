@@ -1,0 +1,14 @@
+{
+  "best_config": {
+    "features": "history + weather",
+    "target": "clearness index",
+    "model": "GradientBoosting"
+  },
+  "n_train_rows": 17490,
+  "n_test_rows": 4386,
+  "test_rmse_best": 0.6573723973884337,
+  "test_mae_best": 0.4153540707709357,
+  "test_rmse_persistence": 0.8234702213355117,
+  "test_rmse_climatology": 0.7802460279253923,
+  "mean_test_ghi": 4.962402416780666
+}
